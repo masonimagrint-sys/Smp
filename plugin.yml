@@ -1,0 +1,7 @@
+name: SMPCore
+version: '0.1.0'
+main: me.smp.core.SMPCore
+api-version: '1.21.11'
+permissions:
+  smpcore.admin:
+    default: op

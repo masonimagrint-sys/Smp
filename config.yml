@@ -1,0 +1,21 @@
+# false = command is not registered, so another plugin can use it (restart needed)
+commands:
+  settings: true
+  banitem: true
+  spawn: true
+  setspawn: true
+  home: true
+  sethome: true
+  heal: true
+  vanish: true
+features:
+  pvp: true
+  ban-netherite: false
+  ban-explosives: false
+  fire-spread: true
+  cooldowns: true
+damage-percent: 100
+cooldown-seconds:
+  ender-pearl: 15
+  golden-apple: 10
+banned-items: []
